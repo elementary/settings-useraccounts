@@ -3,79 +3,81 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-26 15:34+0000\n"
-"PO-Revision-Date: 2024-08-07 18:16+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-useraccounts/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"useraccounts/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-02-09 05:59+0000\n"
 
 #: src/Plug.vala:37
 msgid "User Accounts"
-msgstr ""
+msgstr "Օգտատերերի հաշիվներ"
 
 #: src/Plug.vala:38
 msgid ""
 "Manage account permissions and configure user names, passwords, and photos"
 msgstr ""
+"Կառավարել հաշիվների թույլտվություններն և կարգավորել օգտանունները, "
+"գաղտնաբառերն ու լուսանկարները"
 
 #: src/Plug.vala:82
 msgid "Avatar"
-msgstr ""
+msgstr "Ավատար"
 
 #: src/Plug.vala:83
 msgid "Full name"
-msgstr ""
+msgstr "Անուն և ազգանուն"
 
 #: src/Plug.vala:84 src/Views/UserSettingsView.vala:177
 msgid "Account type"
-msgstr ""
+msgstr "Հաշվի տեսակ"
 
 #: src/Plug.vala:85 src/Views/UserSettingsView.vala:185
 msgid "Language"
-msgstr ""
+msgstr "Լեզու"
 
 #: src/Plug.vala:86
 msgid "Log in automatically"
-msgstr ""
+msgstr "Ավտոմատ մուտք գործել"
 
 #: src/Plug.vala:87 src/Dialogs/ChangePasswordDialog.vala:76
 msgid "Change Password"
-msgstr ""
+msgstr "Փոխել գաղտնաբառը"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
 #: src/Views/MainView.vala:117
 msgid "Guest Session"
-msgstr ""
+msgstr "Հյուրի աշխատաշրջան"
 
 #: src/Dialogs/AvatarDialog.vala:30
 msgid "Crop & Position"
-msgstr ""
+msgstr "Կտրում և դիրքավորում"
 
 #: src/Dialogs/AvatarDialog.vala:31
 msgid "Choose the part of the image to use as an avatar."
-msgstr ""
+msgstr "Ընտրեք պատկերի այն հատվածը, որը կօգտագործվի որպես ավատար։"
 
 #: src/Dialogs/AvatarDialog.vala:38
 msgid "Change Avatar"
-msgstr ""
+msgstr "Փոխել ավատարը"
 
 #: src/Dialogs/ChangePasswordDialog.vala:33
 msgid "Current Password"
-msgstr ""
+msgstr "Ընթացիկ գաղտնաբառ"
 
 #: src/Dialogs/ChangePasswordDialog.vala:37
 msgid "Press to authenticate"
-msgstr ""
+msgstr "Սեղմեք՝ նույնականացնելու համար"
 
 #: src/Dialogs/ChangePasswordDialog.vala:41
 msgid "Authentication failed"
-msgstr ""
+msgstr "Նույնականացումը ձախողվեց"
 
 #: src/Dialogs/ChangePasswordDialog.vala:74 src/Dialogs/NewUserDialog.vala:70
 #: src/Dialogs/FingerprintDialog.vala:65
@@ -84,192 +86,201 @@ msgstr "Չեղարկել"
 
 #: src/Dialogs/NewUserDialog.vala:18
 msgid "Standard User"
-msgstr ""
+msgstr "Ստանդարտ օգտատեր"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
 #: src/Widgets/UserItem.vala:94
 msgid "Administrator"
-msgstr ""
+msgstr "Ադմինիստրատոր"
 
 #: src/Dialogs/NewUserDialog.vala:22
 msgid "Account Type"
-msgstr ""
+msgstr "Հաշվի տեսակ"
 
 #: src/Dialogs/NewUserDialog.vala:31
 msgid "Full Name"
-msgstr ""
+msgstr "Անուն և ազգանուն"
 
 #: src/Dialogs/NewUserDialog.vala:37
 msgid "Username"
-msgstr ""
+msgstr "Օգտանուն"
 
 #: src/Dialogs/NewUserDialog.vala:72
 msgid "Create User"
-msgstr ""
+msgstr "Ստեղծել օգտատեր"
 
 #: src/Dialogs/NewUserDialog.vala:132
 msgid "Username is already taken"
-msgstr ""
+msgstr "Օգտանունն արդեն զբաղված է"
 
 #: src/Dialogs/NewUserDialog.vala:134
 msgid "Username can only contain lowercase letters and numbers, without spaces"
-msgstr ""
+msgstr "Օգտանունը կարող է պարունակել միայն փոքրատառեր և թվեր՝ առանց բացատների"
 
 #: src/Dialogs/FingerprintDialog.vala:41
 msgid "Enrolling fingerprint"
-msgstr ""
+msgstr "Մատնահետքի գրանցում"
 
 #: src/Dialogs/FingerprintDialog.vala:46
 msgid "Touch the fingerprint sensor to begin."
-msgstr ""
+msgstr "Սկսելու համար հպեք մատնահետքի սենսորին։"
 
 #: src/Dialogs/FingerprintDialog.vala:82
 msgid "Finish"
-msgstr ""
+msgstr "Ավարտել"
 
 #: src/Dialogs/FingerprintDialog.vala:88
 msgid "Fingerprint device not available."
-msgstr ""
+msgstr "Մատնահետքի սարքը հասանելի չէ։"
 
 #: src/Dialogs/FingerprintDialog.vala:122
 msgid "Enrollment complete"
-msgstr ""
+msgstr "Գրանցումն ավարտված է"
 
 #: src/Dialogs/FingerprintDialog.vala:123
 msgid "This fingerprint can now be used for authentication."
-msgstr ""
+msgstr "Այժմ այս մատնահետքը կարող է օգտագործվել նույնականացման համար։"
 
 #: src/Dialogs/FingerprintDialog.vala:127
 msgid "Enrolling failed. Cancel and try again."
-msgstr ""
+msgstr "Գրանցումը ձախողվեց։ Չեղարկեք և կրկին փորձեք։"
 
 #: src/Dialogs/FingerprintDialog.vala:134
 msgid "Stage passed. Lift your finger and touch the sensor again."
-msgstr ""
+msgstr "Փուլն ավարտվեց։ Բարձրացրեք մատն և նորից հպեք սենսորին։"
 
 #: src/Dialogs/FingerprintDialog.vala:137
 msgid "Trying to scan again"
-msgstr ""
+msgstr "Կրկին սկանավորելու փորձ"
 
 #: src/Dialogs/FingerprintDialog.vala:140
 msgid "The swipe was too short. Lift your finger and swipe the sensor again."
 msgstr ""
+"Սահեցումը չափազանց կարճ էր։ Բարձրացրեք մատն և նորից սահեցրեք սենսորի վրայով։"
 
 #: src/Dialogs/FingerprintDialog.vala:143
 msgid "The touch was too fast. Lift your finger and touch the sensor again."
-msgstr ""
+msgstr "Հպումը չափազանց արագ էր։ Բարձրացրեք մատն և նորից հպեք սենսորին։"
 
 #: src/Dialogs/FingerprintDialog.vala:146
 msgid ""
 "The fingerprint was not centered on the sensor. Lift your finger and touch "
 "the sensor again."
 msgstr ""
+"Մատնահետքը սենսորի կենտրոնում չէր։ Բարձրացրեք մատն և նորից հպեք սենսորին։"
 
 #: src/Dialogs/FingerprintDialog.vala:149
 msgid "Remove your finger and try again"
-msgstr ""
+msgstr "Հեռացրեք մատն և կրկին փորձեք"
 
 #: src/Dialogs/FingerprintDialog.vala:153
 msgid "Can't remember additional fingerprints"
-msgstr ""
+msgstr "Հնարավոր չէ պահել լրացուցիչ մատնահետքեր"
 
 #: src/Dialogs/FingerprintDialog.vala:154
 msgid "Forget a saved fingerprint and try again."
-msgstr ""
+msgstr "Ջնջեք պահված մատնահետքերից մեկն և կրկին փորձեք։"
 
 #: src/Dialogs/FingerprintDialog.vala:158
 msgid "This fingerprint is already enrolled."
-msgstr ""
+msgstr "Այս մատնահետքն արդեն գրանցված է։"
 
 #: src/Dialogs/FingerprintDialog.vala:161
 msgid "The fingerprint sensor was disconnected."
-msgstr ""
+msgstr "Մատնահետքի սենսորն անջատվեց։"
 
 #: src/Dialogs/FingerprintDialog.vala:165
 msgid "Something went wrong"
-msgstr ""
+msgstr "Ինչ-որ բան այն չէ"
 
 #: src/Dialogs/FingerprintDialog.vala:166
 msgid "Cancel and try again"
-msgstr ""
+msgstr "Չեղարկեք և կրկին փորձեք"
 
 #: src/Views/GuestSettingsView.vala:14
 msgid ""
 "The Guest Session allows someone to use a temporary default account without "
 "a password."
 msgstr ""
+"Հյուրի աշխատաշրջանը թույլ է տալիս օգտվել ժամանակավոր լռելյայն հաշվից՝ առանց "
+"գաղտնաբառի։"
 
 #: src/Views/GuestSettingsView.vala:15
 msgid "Once they log out, all of their settings and data will be deleted."
 msgstr ""
+"Աշխատաշրջանից դուրս գալուց հետո նրա բոլոր կարգավորումներն ու տվյալները "
+"կջնջվեն։"
 
 #: src/Views/GuestSettingsView.vala:26
 msgid "Log In automatically:"
-msgstr ""
+msgstr "Մուտք գործել ավտոմատ՝"
 
 #: src/Views/GuestSettingsView.vala:36
 msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr ""
+"Հյուրի աշխատաշրջանի փոփոխություններն ուժի մեջ կմտնեն միայն համակարգը "
+"վերագործարկելուց հետո"
 
 #: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
 #: src/Views/MainView.vala:225
 msgid "Unable to acquire permission"
-msgstr ""
+msgstr "Չհաջողվեց թույլտվություն ստանալ"
 
 #: src/Views/GuestSettingsView.vala:99
 msgid ""
 "The guest account cannot be modified without the required system permission."
 msgstr ""
+"Առանց համակարգի անհրաժեշտ թույլտվության հնարավոր չէ փոփոխել հյուրի հաշիվը։"
 
 #: src/Views/MainView.vala:29
 msgid "My Account"
-msgstr ""
+msgstr "Իմ հաշիվը"
 
 #: src/Views/MainView.vala:31
 msgid "Other Accounts"
-msgstr ""
+msgstr "Այլ հաշիվներ"
 
 #: src/Views/MainView.vala:38
 msgid "Create User Account…"
-msgstr ""
+msgstr "Ստեղծել օգտատիրոջ հաշիվ…"
 
 #: src/Views/MainView.vala:71
 msgid "Undo"
-msgstr ""
+msgstr "Հետարկել"
 
 #: src/Views/MainView.vala:159
 msgid "A new account cannot be created without the required system permission."
-msgstr ""
+msgstr "Առանց համակարգի անհրաժեշտ թույլտվության հնարավոր չէ ստեղծել նոր հաշիվ։"
 
 #: src/Views/MainView.vala:226
 msgid "An account cannot be removed without the required system permission."
-msgstr ""
+msgstr "Առանց համակարգի անհրաժեշտ թույլտվության հնարավոր չէ հեռացնել հաշիվը։"
 
 #: src/Views/MainView.vala:248
 #, c-format
 msgid "Removed “%s”"
-msgstr ""
+msgstr "«%s»-ը հեռացվեց"
 
 #: src/Views/MainView.vala:306
 msgid "Enabled"
-msgstr ""
+msgstr "Միացված է"
 
 #: src/Views/MainView.vala:308
 msgid "Disabled"
-msgstr ""
+msgstr "Անջատված"
 
 #: src/Views/UserSettingsView.vala:57
 msgid "You do not have permission to change this"
-msgstr ""
+msgstr "Դուք սա փոխելու թույլտվություն չունեք"
 
 #: src/Views/UserSettingsView.vala:58
 msgid "You cannot change this for the currently active user"
-msgstr ""
+msgstr "Դուք չեք կարող սա փոխել ներկայումս ակտիվ օգտատիրոջ համար"
 
 #: src/Views/UserSettingsView.vala:59
 msgid "You cannot remove the last administrator's privileges"
-msgstr ""
+msgstr "Դուք չեք կարող վերջին ադմինիստրատորին զրկել իրավունքներից"
 
 #: src/Views/UserSettingsView.vala:93
 msgid "Remove"
@@ -277,74 +288,75 @@ msgstr "Հեռացնել"
 
 #: src/Views/UserSettingsView.vala:101
 msgid "Set from File…"
-msgstr ""
+msgstr "Ընտրել ֆայլից…"
 
 #: src/Views/UserSettingsView.vala:142 src/Views/UserSettingsView.vala:426
 #: src/Views/UserSettingsView.vala:435
 msgid "Account Lock"
-msgstr ""
+msgstr "Հաշվի կողպում"
 
 #: src/Views/UserSettingsView.vala:171
 msgid "Standard"
-msgstr ""
+msgstr "Ստանդարտ"
 
 #: src/Views/UserSettingsView.vala:255
 msgid "Click to switch to Language & Region Settings"
-msgstr ""
+msgstr "Սեղմեք՝ «Լեզու և տարածաշրջան» կարգավորումներին անցնելու համար"
 
 #: src/Views/UserSettingsView.vala:268
 msgid "Log In automatically"
-msgstr ""
+msgstr "Ավտոմատ մուտք գործել"
 
 #: src/Views/UserSettingsView.vala:280
 msgid "Set Up Fingerprint…"
-msgstr ""
+msgstr "Կարգավորել մատնահետքը…"
 
 #: src/Views/UserSettingsView.vala:285
 msgid "Remove Fingerprint"
-msgstr ""
+msgstr "Հեռացնել մատնահետքը"
 
 #: src/Views/UserSettingsView.vala:332
 msgid "Change Password…"
-msgstr ""
+msgstr "Փոխել գաղտնաբառը…"
 
 #: src/Views/UserSettingsView.vala:348
 msgid "Remove Account"
-msgstr ""
+msgstr "Հեռացնել հաշիվը"
 
 #: src/Views/UserSettingsView.vala:361
 msgid "Some settings require administrator rights to be changed"
 msgstr ""
+"Որոշ կարգավորումներ փոխելու համար անհրաժեշտ են ադմինիստրատորի իրավունքներ"
 
 #: src/Views/UserSettingsView.vala:732
 #, c-format
 msgid "Unable to change the password for %s"
-msgstr ""
+msgstr "Չհաջողվեց փոխել %s-ի գաղտնաբառը"
 
 #: src/Views/UserSettingsView.vala:753
 msgid "Images"
-msgstr ""
+msgstr "Պատկերներ"
 
 #: src/Views/UserSettingsView.vala:759
 msgid "Select an image"
-msgstr ""
+msgstr "Ընտրեք պատկեր"
 
 #: src/Views/UserSettingsView.vala:760
 msgid "Open"
-msgstr ""
+msgstr "Բացել"
 
 #: src/Widgets/PasswordEditor.vala:39
 msgid "Choose a Password"
-msgstr ""
+msgstr "Ընտրեք գաղտնաբառ"
 
 #: src/Widgets/PasswordEditor.vala:60
 msgid "Confirm Password"
-msgstr ""
+msgstr "Հաստատեք գաղտնաբառը"
 
 #: src/Widgets/PasswordEditor.vala:67
 msgid "Show passwords"
-msgstr ""
+msgstr "Ցուցադրել գաղտնաբառերը"
 
 #: src/Widgets/PasswordEditor.vala:146
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Գաղտնաբառերը չեն համընկնում"
