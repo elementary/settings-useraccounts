@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2026-10-18 20:03+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -49,7 +49,7 @@ msgid "Change Password"
 msgstr "變更密碼"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "訪客作業階段"
 
@@ -87,7 +87,7 @@ msgid "Standard User"
 msgstr "標準使用者"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "管理員"
 
@@ -212,8 +212,8 @@ msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr "訪客作業階段直到您重新啟動系統後才會生效"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "無法取得權限"
 
@@ -238,24 +238,24 @@ msgstr "建立使用者帳號…"
 msgid "Undo"
 msgstr "復原"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr "無法在未獲得系統許可的情況下建立新帳號。"
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "無法在未獲得系統許可的情況下移除帳號。"
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "已移除「%s」"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "已啟用"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "已停用"
 

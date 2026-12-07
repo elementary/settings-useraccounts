@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2025-10-06 12:55+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://l10n.elementaryos.org/projects/settings/"
@@ -49,7 +49,7 @@ msgid "Change Password"
 msgstr "החלפת הסיסמה"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "הפעלת אורח"
 
@@ -87,7 +87,7 @@ msgid "Standard User"
 msgstr "משתמש רגיל"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "מנהל"
 
@@ -217,8 +217,8 @@ msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr "השינויים שנערכים בהפעלת המשתמש לא יחולו עד להפעלת המערכת שלך מחדש"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "לא ניתן להשיג הרשאה"
 
@@ -243,24 +243,24 @@ msgstr "יצירת חשבון משתמש…"
 msgid "Undo"
 msgstr "ביטול"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr "לא ניתן ליצור חשבון חדש מבלי הרשאות המערכת הנדרשות."
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "לא ניתן להסיר חשבון מבלי הרשאות המערכת הנדרשות."
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "„%s” הוסר"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "פעיל"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "מושבתת"
 

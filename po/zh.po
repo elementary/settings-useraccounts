@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -39,7 +39,7 @@ msgid "Change Password"
 msgstr ""
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr ""
 
@@ -77,7 +77,7 @@ msgid "Standard User"
 msgstr ""
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr ""
 
@@ -202,8 +202,8 @@ msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr ""
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr ""
 
@@ -228,24 +228,24 @@ msgstr ""
 msgid "Undo"
 msgstr ""
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr ""
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr ""
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr ""
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr ""
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr ""
 

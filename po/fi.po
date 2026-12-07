@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2026-03-22 15:55+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://l10n.elementaryos.org/projects/settings/"
@@ -51,7 +51,7 @@ msgid "Change Password"
 msgstr "Vaihda salasana"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "Vierasistunto"
 
@@ -89,7 +89,7 @@ msgid "Standard User"
 msgstr "Peruskäyttäjä"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "Ylläpitäjä"
 
@@ -222,8 +222,8 @@ msgstr ""
 "Vierasistunnon muutokset eivät tule voimaan, ennen kuin käynnistät "
 "järjestelmän uudelleen"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "Käyttöoikeuden saaminen ei onnistu"
 
@@ -249,25 +249,25 @@ msgstr "Luo käyttäjätunnus…"
 msgid "Undo"
 msgstr "Kumoa"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr ""
 "Uutta tiliä ei voi luoda ilman vaadittua järjestemätason käyttöoikeutta."
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "Tiliä ei voi poistaa ilman vaadittua järjestelmätason käyttöoikeutta."
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "Poistettu “%s”"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "Käytössä"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "Pois käytöstä"
 

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2026-12-01 19:05+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
@@ -51,7 +51,7 @@ msgid "Change Password"
 msgstr "Փոխել գաղտնաբառը"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "Հյուրի աշխատաշրջան"
 
@@ -89,7 +89,7 @@ msgid "Standard User"
 msgstr "Ստանդարտ օգտատեր"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "Ադմինիստրատոր"
 
@@ -222,8 +222,8 @@ msgstr ""
 "Հյուրի աշխատաշրջանի փոփոխություններն ուժի մեջ կմտնեն միայն համակարգը "
 "վերագործարկելուց հետո"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "Չհաջողվեց թույլտվություն ստանալ"
 
@@ -249,24 +249,24 @@ msgstr "Ստեղծել օգտատիրոջ հաշիվ…"
 msgid "Undo"
 msgstr "Հետարկել"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr "Առանց համակարգի անհրաժեշտ թույլտվության հնարավոր չէ ստեղծել նոր հաշիվ։"
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "Առանց համակարգի անհրաժեշտ թույլտվության հնարավոր չէ հեռացնել հաշիվը։"
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "«%s»-ը հեռացվեց"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "Միացված է"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "Անջատված"
 
