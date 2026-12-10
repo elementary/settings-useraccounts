@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2025-09-20 00:55+0000\n"
 "Last-Translator: TomiOhl <ohlslager.tom@gmail.com>\n"
 "Language-Team: Hungarian <https://l10n.elementaryos.org/projects/settings/"
@@ -49,7 +49,7 @@ msgid "Change Password"
 msgstr "Jelszó megváltoztatása"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "Vendég munkamenet"
 
@@ -87,7 +87,7 @@ msgid "Standard User"
 msgstr "Normál felhasználó"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "Rendszergazda"
 
@@ -227,8 +227,8 @@ msgstr ""
 "A vendég munkamenetre vonatkozó módosítások csak a rendszer újraindítása "
 "után lépnek hatályba"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "Az engedély megszerzése sikertelen"
 
@@ -253,24 +253,24 @@ msgstr "Felhasználói fiók létrehozása…"
 msgid "Undo"
 msgstr "Visszavonás"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr "Nem hozható létre új fiók a kellő rendszerengedély nélkül."
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "Nem távolítható el fiók a kellő rendszerengedély nélkül."
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "\"%s\" eltávolítva"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "Engedélyezve"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "Kikapcsolva"
 

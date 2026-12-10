@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2025-08-03 04:55+0000\n"
 "Last-Translator: JieXu <xujie0739@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -50,7 +50,7 @@ msgid "Change Password"
 msgstr "更改密码"
 
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
-#: src/Views/MainView.vala:117
+#: src/Views/MainView.vala:118
 msgid "Guest Session"
 msgstr "访客会话"
 
@@ -88,7 +88,7 @@ msgid "Standard User"
 msgstr "标准用户"
 
 #: src/Dialogs/NewUserDialog.vala:19 src/Views/UserSettingsView.vala:172
-#: src/Widgets/UserItem.vala:94
+#: src/Widgets/UserItem.vala:69
 msgid "Administrator"
 msgstr "管理员"
 
@@ -213,8 +213,8 @@ msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr "对访客会话的更改将会在重启系统后生效"
 
-#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:158
-#: src/Views/MainView.vala:225
+#: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
+#: src/Views/MainView.vala:217
 msgid "Unable to acquire permission"
 msgstr "无法获取权限"
 
@@ -239,24 +239,24 @@ msgstr "创建账户…"
 msgid "Undo"
 msgstr "撤销"
 
-#: src/Views/MainView.vala:159
+#: src/Views/MainView.vala:151
 msgid "A new account cannot be created without the required system permission."
 msgstr "创建新账户需要管理员权限。"
 
-#: src/Views/MainView.vala:226
+#: src/Views/MainView.vala:218
 msgid "An account cannot be removed without the required system permission."
 msgstr "删除账户需要管理员权限。"
 
-#: src/Views/MainView.vala:248
+#: src/Views/MainView.vala:240
 #, c-format
 msgid "Removed “%s”"
 msgstr "“%s” 已删除"
 
-#: src/Views/MainView.vala:306
+#: src/Views/MainView.vala:298
 msgid "Enabled"
 msgstr "已启用"
 
-#: src/Views/MainView.vala:308
+#: src/Views/MainView.vala:300
 msgid "Disabled"
 msgstr "已禁用"
 

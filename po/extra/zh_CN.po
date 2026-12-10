@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:34+0000\n"
+"POT-Creation-Date: 2026-12-07 20:30+0000\n"
 "PO-Revision-Date: 2025-08-03 04:55+0000\n"
 "Last-Translator: JieXu <xujie0739@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -40,51 +40,51 @@ msgstr "管理账户权限、配置用户信息及头像"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/useraccounts.metainfo.xml.in:34 data/useraccounts.metainfo.xml.in:45
-#: data/useraccounts.metainfo.xml.in:60 data/useraccounts.metainfo.xml.in:73
-#: data/useraccounts.metainfo.xml.in:87
+#: data/useraccounts.metainfo.xml.in:34 data/useraccounts.metainfo.xml.in:43
+#: data/useraccounts.metainfo.xml.in:54 data/useraccounts.metainfo.xml.in:69
+#: data/useraccounts.metainfo.xml.in:82 data/useraccounts.metainfo.xml.in:96
 msgid "Improvements:"
 msgstr "改善项目："
 
-#: data/useraccounts.metainfo.xml.in:36
-msgid "Redesign to make hint text more obvious"
-msgstr "改善设计让提示文字变得更明显"
-
-#: data/useraccounts.metainfo.xml.in:37
-msgid "Restore sidebar position"
-msgstr ""
-
-#: data/useraccounts.metainfo.xml.in:38 data/useraccounts.metainfo.xml.in:48
-#: data/useraccounts.metainfo.xml.in:62 data/useraccounts.metainfo.xml.in:75
-#: data/useraccounts.metainfo.xml.in:92
+#: data/useraccounts.metainfo.xml.in:36 data/useraccounts.metainfo.xml.in:47
+#: data/useraccounts.metainfo.xml.in:57 data/useraccounts.metainfo.xml.in:71
+#: data/useraccounts.metainfo.xml.in:84 data/useraccounts.metainfo.xml.in:101
 msgid "Updated translations"
 msgstr "翻译更新"
 
-#: data/useraccounts.metainfo.xml.in:47
+#: data/useraccounts.metainfo.xml.in:45
+msgid "Redesign to make hint text more obvious"
+msgstr "改善设计让提示文字变得更明显"
+
+#: data/useraccounts.metainfo.xml.in:46
+msgid "Restore sidebar position"
+msgstr ""
+
+#: data/useraccounts.metainfo.xml.in:56
 msgid "Improved screen reader accessibility"
 msgstr "改善屏幕阅读器辅助"
 
-#: data/useraccounts.metainfo.xml.in:69 data/useraccounts.metainfo.xml.in:82
+#: data/useraccounts.metainfo.xml.in:78 data/useraccounts.metainfo.xml.in:91
 msgid "Fixes:"
 msgstr "修复:"
 
-#: data/useraccounts.metainfo.xml.in:71 data/useraccounts.metainfo.xml.in:85
+#: data/useraccounts.metainfo.xml.in:80 data/useraccounts.metainfo.xml.in:94
 msgid "Update permissions when enabling and disabling accounts"
 msgstr "启用或停用帐号时更新权限"
 
-#: data/useraccounts.metainfo.xml.in:84
+#: data/useraccounts.metainfo.xml.in:93
 msgid "Ensure user information in sidebar updates upon changes"
 msgstr "确保更改时侧边栏的用户信息有正确更新"
 
-#: data/useraccounts.metainfo.xml.in:89
+#: data/useraccounts.metainfo.xml.in:98
 msgid "Support locales with 3-letter codes"
 msgstr "支持带有 3 个字母代码的语言环境"
 
-#: data/useraccounts.metainfo.xml.in:90
+#: data/useraccounts.metainfo.xml.in:99
 msgid "Performance improvements"
 msgstr "性能改善"
 
-#: data/useraccounts.metainfo.xml.in:91
+#: data/useraccounts.metainfo.xml.in:100
 msgid "Better support for non-Ubuntu based distributions"
 msgstr "更好地支持非基于 Ubuntu 的发行版"
 
