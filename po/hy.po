@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 20:30+0000\n"
-"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"PO-Revision-Date: 2026-12-19 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "useraccounts/hy/>\n"
@@ -53,7 +53,7 @@ msgstr "Փոխել գաղտնաբառը"
 #: src/Plug.vala:88 src/Views/GuestSettingsView.vala:17
 #: src/Views/MainView.vala:118
 msgid "Guest Session"
-msgstr "Հյուրի աշխատաշրջան"
+msgstr "Հյուրի սեսիա"
 
 #: src/Dialogs/AvatarDialog.vala:30
 msgid "Crop & Position"
@@ -202,14 +202,13 @@ msgid ""
 "The Guest Session allows someone to use a temporary default account without "
 "a password."
 msgstr ""
-"Հյուրի աշխատաշրջանը թույլ է տալիս օգտվել ժամանակավոր լռելյայն հաշվից՝ առանց "
+"Հյուրի սեսիան թույլ է տալիս օգտվել ժամանակավոր լռելյայն հաշվից՝ առանց "
 "գաղտնաբառի։"
 
 #: src/Views/GuestSettingsView.vala:15
 msgid "Once they log out, all of their settings and data will be deleted."
 msgstr ""
-"Աշխատաշրջանից դուրս գալուց հետո նրա բոլոր կարգավորումներն ու տվյալները "
-"կջնջվեն։"
+"Սեսիայից դուրս գալուց հետո նրա բոլոր կարգավորումներն ու տվյալները կջնջվեն։"
 
 #: src/Views/GuestSettingsView.vala:26
 msgid "Log In automatically:"
@@ -219,7 +218,7 @@ msgstr "Մուտք գործել ավտոմատ՝"
 msgid ""
 "Guest session changes will not take effect until you restart your system"
 msgstr ""
-"Հյուրի աշխատաշրջանի փոփոխություններն ուժի մեջ կմտնեն միայն համակարգը "
+"Հյուրի սեսիայի փոփոխություններն ուժի մեջ կմտնեն միայն համակարգը "
 "վերագործարկելուց հետո"
 
 #: src/Views/GuestSettingsView.vala:98 src/Views/MainView.vala:150
