@@ -5,7 +5,6 @@ Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
                libaccountsservice-dev,
                libadwaita-1-dev,
-               libgirepository1.0-dev,
                libgnome-desktop-4-dev,
                libgranite-7-dev (>= 7.4.0),
                libgtk-4-dev (>= 4.10),
